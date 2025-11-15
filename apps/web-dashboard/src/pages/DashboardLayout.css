@@ -1,0 +1,125 @@
+/* Styling untuk Dashboard Layout */
+:root {
+  --sidebar-width: 260px;
+  --header-height: 80px;
+  --sidebar-bg: #1e293b; /* Warna gelap untuk sidebar */
+  --sidebar-text: #e2e8f0;
+  --sidebar-text-hover: #ffffff;
+  --sidebar-accent: #007bff; /* Warna dari KnowledgeBase.css */
+}
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f9fa; /* Latar belakang konten */
+}
+
+/* --- Sidebar --- */
+.sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.sidebar-header {
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+  border-bottom: 1px solid #334155;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.sidebar-nav li {
+  padding: 0 20px;
+}
+
+.sidebar-nav a {
+  display: block;
+  padding: 12px 16px;
+  color: var(--sidebar-text);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.sidebar-nav a:hover {
+  background-color: #334155;
+  color: var(--sidebar-text-hover);
+}
+
+/* Nanti kita bisa tambahkan class 'active' untuk link yang aktif */
+.sidebar-nav a.active {
+  background-color: var(--sidebar-accent);
+  color: #fff;
+}
+
+
+/* --- Konten Utama --- */
+.main-content {
+  flex-grow: 1;
+  margin-left: var(--sidebar-width); /* Memberi ruang untuk sidebar */
+  display: flex;
+  flex-direction: column;
+}
+
+.main-header {
+  height: var(--header-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.main-header h1 {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.main-header p {
+  font-size: 14px;
+  color: #6c757d;
+  margin: 0;
+}
+
+.logout-button {
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #dc3545; /* Merah untuk logout */
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #c82333;
+}
+
+/* Ini adalah wrapper untuk konten halaman (Outlet) */
+.page-content {
+  padding: 30px;
+  flex-grow: 1;
+}

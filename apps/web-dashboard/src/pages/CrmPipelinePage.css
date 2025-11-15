@@ -1,0 +1,120 @@
+/* apps/web-dashboard/src/pages/CrmPipelinePage.css */
+
+.pipeline-page {
+  padding: 24px;
+  background-color: #f4f7fa;
+  /* 60px = asumsi tinggi header Anda */
+  height: calc(100vh - 60px); 
+  box-sizing: border-box;
+  
+  /* === PERBAIKAN CSS SLIDING === */
+  overflow: hidden; /* Sembunyikan overflow di level halaman */
+  display: flex; /* Gunakan flexbox */
+  flex-direction: column; /* Susun dari atas ke bawah */
+  /* ================================== */
+}
+
+.pipeline-header {
+  margin-bottom: 20px;
+  flex-shrink: 0; /* Jangan biarkan header menyusut */
+}
+
+.pipeline-header h2 {
+  color: #1a202c;
+  font-size: 24px;
+}
+
+.pipeline-board {
+  display: flex;
+  gap: 16px;
+  
+  /* === PERBAIKAN CSS BOARD === */
+  overflow-x: auto; /* Scrollbar horizontal HANYA akan muncul di sini */
+  flex: 1; /* Ambil sisa ruang vertikal */
+  min-height: 0; /* Wajib untuk flex + overflow */
+  /* =========================== */
+
+  padding-bottom: 20px; /* Beri jarak di bawah board */
+}
+
+.pipeline-loading,
+.pipeline-error {
+  padding: 20px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.pipeline-error {
+  color: #e53e3e;
+  background-color: #fff5f5;
+  border: 1px solid #e53e3e;
+  border-radius: 8px;
+}
+
+/* (Sisa style Anda untuk card, kolom, dll.) */
+/* ... */
+.pipeline-column {
+  flex: 1; 
+  min-width: 280px;
+  max-width: 320px;
+  background-color: #edf2f7;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.column-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #4a5568;
+  padding: 0 4px 12px 4px;
+  border-bottom: 2px solid #cbd5e0;
+  margin-bottom: 12px;
+  text-transform: capitalize;
+}
+
+.column-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 200px;
+}
+
+.contact-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  cursor: grabbing;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.contact-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0 0 8px 0;
+}
+
+.contact-card p {
+  font-size: 13px;
+  color: #718096;
+  margin: 0 0 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-card-empty {
+  font-size: 13px;
+  color: #a0aec0;
+  padding: 20px 10px;
+  text-align: center;
+  border: 2px dashed #cbd5e0;
+  border-radius: 6px;
+}

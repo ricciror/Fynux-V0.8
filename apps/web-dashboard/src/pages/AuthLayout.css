@@ -1,0 +1,43 @@
+/* Styling untuk Auth Layout (Login & Register) */
+:root {
+  --auth-bg: #f8f9fa; /* Latar belakang abu-abu muda */
+  --auth-card-bg: #ffffff;
+  --auth-brand-color: #333;
+  --auth-border-color: #e9ecef;
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.auth-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: var(--auth-bg);
+  font-family: var(--font-family);
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 450px; /* Lebar kartu form */
+  background-color: var(--auth-card-bg);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden; /* Agar border-radius rapi */
+}
+
+.auth-header {
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--auth-border-color);
+  text-align: center;
+}
+
+.auth-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--auth-brand-color);
+}
+
+.auth-content {
+  padding: 32px;
+}

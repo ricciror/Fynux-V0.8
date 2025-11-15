@@ -1,0 +1,83 @@
+/* CSS Bersama untuk Form Login & Register */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.auth-form-group input {
+  font-family: inherit;
+  font-size: 15px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.auth-form-group input:focus {
+  outline: none;
+  border-color: #007bff; /* Warna primer */
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.auth-button {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #007bff; /* Warna primer */
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+.auth-button:hover {
+  background-color: #0056b3;
+}
+
+.auth-feedback {
+  font-size: 14px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.auth-feedback.error {
+  color: #dc3545;
+  background-color: #fdecea;
+}
+
+.auth-feedback.success {
+  color: #28a745;
+  background-color: #e6f7ec;
+}
+
+.auth-link {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 16px;
+}
+
+.auth-link a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}

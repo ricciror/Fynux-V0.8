@@ -1,0 +1,137 @@
+/* src/pages/CrmPage.css */
+.crm-page-container {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+.crm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.crm-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.crm-add-button {
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #007bff; /* Warna primer */
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.crm-add-button:hover {
+  background-color: #0056b3;
+}
+
+.crm-loading,
+.crm-error {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: #666;
+}
+
+.crm-error {
+  color: #dc3545;
+  background-color: #fdecea;
+  border: 1px solid #dc3545;
+  border-radius: 6px;
+}
+
+.crm-table-container {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow-x: auto; /* Agar tabel bisa scroll horizontal di layar kecil */
+}
+
+.crm-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.crm-table th,
+.crm-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 14px;
+  white-space: nowrap; /* Agar teks tidak wrap */
+}
+
+.crm-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+}
+
+.crm-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.crm-table tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+/* Styling untuk tombol aksi di tabel */
+.crm-action-button {
+  font-size: 13px;
+  font-weight: 500;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: background-color 0.2s, color 0.2s;
+  /* Tambahan untuk tag <Link> agar terlihat seperti tombol */
+  text-decoration: none; 
+  display: inline-block;
+}
+
+.crm-action-button.view {
+  background-color: #e9ecef;
+  color: #495057;
+}
+.crm-action-button.view:hover {
+  background-color: #dee2e6;
+}
+
+.crm-action-button.follow-up {
+  background-color: #28a745; /* Hijau untuk follow up */
+  color: white;
+}
+.crm-action-button.follow-up:hover {
+  background-color: #218838;
+}
+
+/* --- TAMBAHAN BARU DI SINI --- */
+
+/* Tombol Edit (Kuning/Warning) */
+.crm-action-button.edit {
+  background-color: #fff3cd; /* Kuning muda */
+  color: #856404; /* Kuning tua (teks) */
+}
+.crm-action-button.edit:hover {
+  background-color: #ffeeba;
+}
+
+/* Tombol Delete (Merah/Danger) */
+.crm-action-button.delete {
+  background-color: #fdecea; /* Merah muda (dari .crm-error) */
+  color: #dc3545;      /* Merah tua (dari .crm-error) */
+}
+.crm-action-button.delete:hover {
+  background-color: #f8d7da;
+}
